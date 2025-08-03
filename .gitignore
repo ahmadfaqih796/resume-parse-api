@@ -1,4 +1,8 @@
+# file
+database.py
+
 # folder
 **/__pycache__
 /env
 /uploads
+/model_resume_ner
